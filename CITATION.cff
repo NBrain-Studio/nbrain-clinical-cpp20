@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use nbrain-clinical-cpp20 in research or production systems, please cite it as below."
+type: software
+title: "nbrain-clinical-cpp20: Header-Only C++20 Clinical Imaging & PACS SDK"
+abstract: "Header-only C++20 DICOM Part-10 PHI scrubber, MedCore CephTrace float64 geometry, and Saudi/UAE Luhn validators."
+version: "1.0.0"
+date-released: "2026-12-06"
+license: MIT
+repository-code: "https://github.com/NBrain-Studio/nbrain-clinical-cpp20"
+url: "https://nbra.in/"
+authors:
+  - family-names: "Badr El-Din"
+    given-names: "Nadeem Mohamed"
+    orcid: "https://orcid.org/0009-0005-5836-2631"
+    affiliation: "NBrain AI Research Lab (nbra.in) & Helwan International Technological University (HITU)"
+    website: "https://nadeembadr.com/about/"
+keywords:
+  - "cpp20"
+  - "dicom"
+  - "pacs"
+  - "cephalometrics"
+  - "cmake"
+  - "vcpkg"
+  - "nbrain"
+references:
+  - type: article
+    title: "Production-Grade Saudi ZATCA Phase 2 TLV E-Invoicing and Model Context Protocol (MCP) Architecture"
+    doi: "10.5281/zenodo.24876434"
+    authors:
+      - family-names: "Badr El-Din"
+        given-names: "Nadeem Mohamed"
+        orcid: "https://orcid.org/0009-0005-5836-2631"

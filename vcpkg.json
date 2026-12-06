@@ -1,0 +1,7 @@
+{
+  "name": "nbrain-clinical-cpp20",
+  "version": "1.0.0",
+  "description": "Header-only C++20 hospital PACS DICOM PHI scrubber, MedCore CephTrace float64 geometry, and Saudi/UAE ID validators",
+  "homepage": "https://nbrain-studio.github.io/",
+  "license": "MIT"
+}
